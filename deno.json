@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --watch src/Calculate.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "@/": "./src/",
+    "@/config": "./src/config/index.ts",
+    "@/types": "./src/types/index.ts",
+    "@/services": "./src/services/index.ts"
+  }
+}

@@ -1,0 +1,12 @@
+# Env files
+.env
+.env.*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+coverage
